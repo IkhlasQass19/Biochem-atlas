@@ -1,0 +1,13 @@
+{
+  "accession": "A4GE70",
+  "name": "3,7-dimethylxanthine N-methyltransferase",
+  "organism": "Coffea canephora",
+  "gene": "DXMT",
+  "sequence_length": 384,
+  "uniprot_url": "https://www.uniprot.org/uniprotkb/A4GE70",
+  "source_url": "https://rest.uniprot.org/uniprotkb/A4GE70.json",
+  "uniprot_release": "2026_04",
+  "entry_version": 66,
+  "retrieved": "2026-12-01",
+  "source_sha256": "a582189cd94e8b0104977f6718b8b1a08a6b372f1e0980cb935547d4e98e4a9e"
+}

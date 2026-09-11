@@ -1,0 +1,30 @@
+[
+  {
+    "id":"caffeine-3rfm",
+    "molecule_id":"caffeine",
+    "accession":"P29274",
+    "pdb_id":"3RFM",
+    "chain_id":"A",
+    "ligand_code":"CFF",
+    "ligand_residue":330,
+    "evidence_url":"https://doi.org/10.1016/j.str.2011.06.014",
+    "relationship":"The deposited diffraction model places caffeine in the thermostabilised human adenosine A2A receptor.",
+    "construct_note":"The crystallised receptor contains engineered substitutions and a truncated C terminus.",
+    "depositors":"Doré AS et al.",
+    "sha256":"feb7edc51bd2553c930f0fe1af1ccf6190541665327d1af92efea78e9a371bfc"
+  },
+  {
+    "id":"theobromine-2efj",
+    "molecule_id":"theobromine",
+    "accession":"A4GE70",
+    "pdb_id":"2EFJ",
+    "chain_id":"A",
+    "ligand_code":"37T",
+    "ligand_residue":502,
+    "evidence_url":"https://doi.org/10.1104/pp.106.094854",
+    "relationship":"The deposited diffraction model places theobromine in a coffee-plant methyltransferase alongside the cofactor product S-adenosyl-L-homocysteine.",
+    "construct_note":"The deposited coordinates cover part of the reference protein. Author numbering identifies the ligand in chain A.",
+    "depositors":"McCarthy AA and McCarthy JG",
+    "sha256":"80111eef9dc6ce2bb360513d2ffbec56a934e86a79ec3dc78fccca5983d9b498"
+  }
+]

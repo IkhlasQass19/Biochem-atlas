@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "representation": "parent-v1",
+  "target": "log10(mol/L)",
+  "split_sha256": "ecaaf3792d8e5cc53d634e8c7f4dc925ea72756f54a6ca889b87966ff8086abe",
+  "checkpoints_sha256": {
+    "classical": "a4112f73e802d6e1e1ab6d168d01fcaf70fe6f0c42302e58a8fe3235f554db6e",
+    "graph": "3a98c7483aa9a5f4e0df57c64f27c7503e133b5d67d769c27eb1f8b4f8e65399"
+  },
+  "reports_sha256": {
+    "classical.json": "d0859f8564d0e0974d0fb80702173b2b9cd9fafceeaf2af7805f797b6a02f2f3",
+    "graph.json": "4930bc5d8f8cc726e7b5b3c098a352faaf6b7a49c8fc6dc320cdb3d3026f4138"
+  },
+  "molecules": {
+    "caffeine": {
+      "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+      "benchmark_partition": "calibration",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": 0.7885929748896885,
+            "lower": -1.291519200036313,
+            "upper": 2.86870514981569
+          },
+          "fingerprint_rf": {
+            "value": -2.2056232545882946,
+            "lower": -5.2703003875248005,
+            "upper": 0.8590538783482118
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "calibration",
+        "nearest_train_tanimoto": 0.25,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -1.7043526388127987,
+        "interval": [
+          -3.457315270589312,
+          0.04860999296371471
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.25,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      }
+    },
+    "theobromine": {
+      "smiles": "Cn1cnc2c1c(=O)[nH]c(=O)n2C",
+      "benchmark_partition": "calibration",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": 0.4596945963433421,
+            "lower": -1.6204175785826593,
+            "upper": 2.5398067712693435
+          },
+          "fingerprint_rf": {
+            "value": -1.6448284133184528,
+            "lower": -4.7095055462549595,
+            "upper": 1.4198487196180536
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "calibration",
+        "nearest_train_tanimoto": 0.34285714285714286,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -2.027260513816898,
+        "interval": [
+          -3.7802231455934114,
+          -0.2742978820403845
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.34285714285714286,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "theophylline": {
+      "smiles": "Cn1c(=O)c2[nH]cnc2n(C)c1=O",
+      "benchmark_partition": "calibration",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": 0.45969459634334386,
+            "lower": -1.6204175785826576,
+            "upper": 2.5398067712693453
+          },
+          "fingerprint_rf": {
+            "value": -1.7736749720982148,
+            "lower": -4.838352105034721,
+            "upper": 1.2910021608382916
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "calibration",
+        "nearest_train_tanimoto": 0.2682926829268293,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -2.007296425532423,
+        "interval": [
+          -3.7602590573089363,
+          -0.25433379375590937
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.2682926829268293,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      }
+    },
+    "vanillin": {
+      "smiles": "COc1cc(C=O)ccc1O",
+      "benchmark_partition": "absent",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": -1.522291552123962,
+            "lower": -3.602403727049963,
+            "upper": 0.5578206228020395
+          },
+          "fingerprint_rf": {
+            "value": -1.8133731956845238,
+            "lower": -4.87805032862103,
+            "upper": 1.2513039372519825
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "absent",
+        "nearest_train_tanimoto": 0.4722222222222222,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -1.5086836976326403,
+        "interval": [
+          -3.261646329409154,
+          0.24427893414387314
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.4722222222222222,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "vanillic-acid": {
+      "smiles": "COc1cc(C(=O)O)ccc1O",
+      "benchmark_partition": "absent",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": -1.8136529113108482,
+            "lower": -3.89376508623685,
+            "upper": 0.26645926361515326
+          },
+          "fingerprint_rf": {
+            "value": -1.8645013578869045,
+            "lower": -4.929178490823411,
+            "upper": 1.2001757750496018
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "absent",
+        "nearest_train_tanimoto": 0.43333333333333335,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -1.5645525187315787,
+        "interval": [
+          -3.3175151505080924,
+          0.1884101130449347
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.43333333333333335,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "benzoic-acid": {
+      "smiles": "O=C(O)c1ccccc1",
+      "benchmark_partition": "absent",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": -1.8804814978064932,
+            "lower": -3.960593672732495,
+            "upper": 0.19963067711950822
+          },
+          "fingerprint_rf": {
+            "value": -1.6169464352921388,
+            "lower": -4.681623568228645,
+            "upper": 1.4477306976443676
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "absent",
+        "nearest_train_tanimoto": 0.5789473684210527,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -1.0791449027542563,
+        "interval": [
+          -2.8321075345307696,
+          0.6738177290222571
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.5789473684210527,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "salicylic-acid": {
+      "smiles": "O=C(O)c1ccccc1O",
+      "benchmark_partition": "absent",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": -1.74929339882237,
+            "lower": -3.8294055737483714,
+            "upper": 0.3308187761036314
+          },
+          "fingerprint_rf": {
+            "value": -1.4423163577741698,
+            "lower": -4.506993490710676,
+            "upper": 1.6223607751623366
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "absent",
+        "nearest_train_tanimoto": 0.6086956521739131,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -1.0237663384831692,
+        "interval": [
+          -2.7767289702596827,
+          0.7291962932933442
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.6086956521739131,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "citric-acid": {
+      "smiles": "O=C(O)CC(O)(CC(=O)O)C(=O)O",
+      "benchmark_partition": "absent",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": -0.6060826824934589,
+            "lower": -2.6861948574194603,
+            "upper": 1.4740294924325426
+          },
+          "fingerprint_rf": {
+            "value": -0.5400429873511905,
+            "lower": -3.6047201202876966,
+            "upper": 2.524634145585316
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "absent",
+        "nearest_train_tanimoto": 0.19047619047619047,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": -0.31750926707898275,
+        "interval": [
+          -2.070471898855496,
+          1.4354533646975307
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 0.19047619047619047,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": false
+      }
+    },
+    "glycerol": {
+      "smiles": "OCC(O)CO",
+      "benchmark_partition": "train",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": 1.2775558383010228,
+            "lower": -0.8025563366249786,
+            "upper": 3.3576680132270242
+          },
+          "fingerprint_rf": {
+            "value": 0.479964490327381,
+            "lower": -2.5847126426091256,
+            "upper": 3.544641623263887
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "train",
+        "nearest_train_tanimoto": 1.0,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": 1.0684814788832138,
+        "interval": [
+          -0.6844811528932997,
+          2.8214441106597272
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 1.0,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    },
+    "ethanol": {
+      "smiles": "CCO",
+      "benchmark_partition": "train",
+      "baselines": {
+        "models": {
+          "train_mean": {
+            "value": -2.788891304347826,
+            "lower": -6.57,
+            "upper": 0.9922173913043482
+          },
+          "descriptor_ridge": {
+            "value": 0.07763118076712727,
+            "lower": -2.002480994158874,
+            "upper": 2.1577433556931287
+          },
+          "fingerprint_rf": {
+            "value": 0.21178394717261906,
+            "lower": -2.8528931857638873,
+            "upper": 3.2764610801091254
+          }
+        },
+        "interval_level": 0.9,
+        "benchmark_membership": "train",
+        "nearest_train_tanimoto": 1.0,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      },
+      "graph": {
+        "model": "gine-v1",
+        "unit": "log10(mol/L)",
+        "value": 1.1713184114685613,
+        "interval": [
+          -0.5816442203079522,
+          2.9242810432450748
+        ],
+        "nominal_coverage": 0.9,
+        "nearest_train_tanimoto": 1.0,
+        "domain_threshold": 0.2857142857142857,
+        "in_domain": true
+      }
+    }
+  }
+}

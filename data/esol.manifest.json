@@ -1,0 +1,19 @@
+{
+  "name": "MoleculeNet ESOL (Delaney)",
+  "filename": "delaney-processed.csv",
+  "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv",
+  "pinned_mirror": "https://raw.githubusercontent.com/deepchem/deepchem/108af2176a5f876c2df1df922baadb02d647c826/datasets/delaney-processed.csv",
+  "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+  "bytes": 96699,
+  "rows": 1128,
+  "identifier": "Compound ID",
+  "structure": "smiles",
+  "target": "measured log solubility in mols per litre",
+  "target_unit": "log10 of molar aqueous solubility (mol/L)",
+  "original_author": "John S. Delaney",
+  "original_dataset_doi": "10.1021/ci034243x.s001",
+  "original_dataset_license": "CC-BY-NC-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "article_doi": "10.1021/ci034243x",
+  "benchmark_doi": "10.1039/C7SC02664A"
+}

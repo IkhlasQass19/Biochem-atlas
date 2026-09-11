@@ -1,0 +1,12 @@
+[
+  {"id":"caffeine","name":"Caffeine","smiles":"CN1C=NC2=C1C(=O)N(C(=O)N2C)C","pubchem_cid":2519,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/2519"},
+  {"id":"theobromine","name":"Theobromine","smiles":"CN1C=NC2=C1C(=O)NC(=O)N2C","pubchem_cid":5429,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/5429"},
+  {"id":"theophylline","name":"Theophylline","smiles":"CN1C2=C(C(=O)N(C1=O)C)NC=N2","pubchem_cid":2153,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/2153"},
+  {"id":"vanillin","name":"Vanillin","smiles":"COC1=C(C=CC(=C1)C=O)O","pubchem_cid":1183,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/1183"},
+  {"id":"vanillic-acid","name":"Vanillic acid","smiles":"COC1=C(C=CC(=C1)C(=O)O)O","pubchem_cid":8468,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/8468"},
+  {"id":"benzoic-acid","name":"Benzoic acid","smiles":"C1=CC=C(C=C1)C(=O)O","pubchem_cid":243,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/243"},
+  {"id":"salicylic-acid","name":"Salicylic acid","smiles":"C1=CC=C(C(=C1)C(=O)O)O","pubchem_cid":338,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/338"},
+  {"id":"citric-acid","name":"Citric acid","smiles":"C(C(=O)O)C(CC(=O)O)(C(=O)O)O","pubchem_cid":311,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/311"},
+  {"id":"glycerol","name":"Glycerol","smiles":"C(C(CO)O)O","pubchem_cid":753,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/753"},
+  {"id":"ethanol","name":"Ethanol","smiles":"CCO","pubchem_cid":702,"source_url":"https://pubchem.ncbi.nlm.nih.gov/compound/702"}
+]
