@@ -1,5 +1,7 @@
 # BioChem Atlas AI
 
+[2027 roadmap](ROADMAP.md)
+
 BioChem Atlas compares measured molecular properties with model predictions. The explorer combines an RDKit and PyTorch modeling pipeline with a FastAPI service and a Next.js interface. A held-out aqueous-solubility benchmark lets readers compare a graph neural network with three baselines on the same molecules.
 
 [Evaluation report](reports/BioChem-Atlas-Evaluation.pdf) · [Model comparison](#measured-cpu-benchmark) · [Dataset and split](docs/modeling.md#split-design) · [Run locally](#run-the-explorer)
