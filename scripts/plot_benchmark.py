@@ -1,4 +1,5 @@
 """Render the paired holdout comparison. Optional dependency: matplotlib 3.10."""
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -12,17 +13,27 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / 'reports'
 
 
-def read_csv(filename):
-    with (REPORTS / filename).open() as stream:
-        return {row['smiles']: row for row in csv.DictReader(stream)}
+def read_csv(path):
+    rows = {}
+    with path.open(newline='', encoding='utf-8') as stream:
+        for row in csv.DictReader(stream):
+            key = row['smiles']
+            if key in rows:
+                raise ValueError(f'Duplicate structure in {path}: {key}')
+            rows[key] = row
+    return rows
 
 
 def main():
-    baseline = read_csv('test_predictions.csv')
-    graph = read_csv('graph_test_predictions.csv')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--reports', type=Path, default=REPORTS)
+    args = parser.parse_args()
+
+    baseline = read_csv(args.reports / 'test_predictions.csv')
+    graph = read_csv(args.reports / 'graph_test_predictions.csv')
     if baseline.keys() != graph.keys():
         raise ValueError('The held-out structures must match')
-    reports = [json.loads((REPORTS / f'{name}.json').read_text()) for name in ['classical', 'graph']]
+    reports = [json.loads((args.reports / f'{name}.json').read_text(encoding='utf-8')) for name in ['classical', 'graph']]
     if reports[0]['split_sha256'] != reports[1]['split_sha256']:
         raise ValueError('The evaluation split hashes must match')
     y = np.array([float(row['target']) for row in baseline.values()])
@@ -43,9 +54,11 @@ def main():
         ax.spines[['bottom', 'left']].set_color('#c5ccc5')
     axes[0].set_ylabel('Predicted logS')
     fig.suptitle(f'Aqueous solubility on {len(y)} held-out structures', x=.07, ha='left', fontsize=16, fontfamily='serif')
-    fig.text(.07, .02, 'ESOL · seed 42 · both axes in log₁₀(mol/L) · dashed line indicates perfect prediction', fontsize=8, color='#454d48')
+    seed = reports[0]['config']['seed']
+    fig.text(.07, .02, f'ESOL · seed {seed} · both axes in log₁₀(mol/L) · dashed line indicates perfect prediction',
+             fontsize=8, color='#454d48')
     fig.subplots_adjust(left=.07, right=.985, bottom=.19, top=.74, wspace=.18)
-    fig.savefig(REPORTS / 'heldout-comparison.png', dpi=175, facecolor='white')
+    fig.savefig(args.reports / 'heldout-comparison.png', dpi=175, facecolor='white')
     plt.close(fig)
 
 
