@@ -1,0 +1,185 @@
+[
+  {
+    "id": "CID-2519",
+    "title": "Caffeine · PubChem CID 2519",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519",
+    "passage": "Caffeine has methyl groups at positions 1, 3 and 7 of its xanthine ring system. PubChem reports a calculated hydrogen bond donor count of 0 for this structure.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "caffeine"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups hydrogen bonding donors"
+  },
+  {
+    "id": "CID-5429",
+    "title": "Theobromine · PubChem CID 5429",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5429",
+    "passage": "Theobromine has methyl groups at positions 3 and 7 of the xanthine ring system. PubChem reports a calculated hydrogen bond donor count of 1 for this structure.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "theobromine"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups hydrogen bonding donors"
+  },
+  {
+    "id": "CID-2153",
+    "title": "Theophylline · PubChem CID 2153",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2153",
+    "passage": "Theophylline has methyl groups at positions 1 and 3 of its xanthine ring system. PubChem reports a calculated hydrogen bond donor count of 1 for this structure.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "theophylline"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups hydrogen bonding donors"
+  },
+  {
+    "id": "CID-1183",
+    "title": "Vanillin · PubChem CID 1183",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1183",
+    "passage": "Vanillin carries an aldehyde, a methoxy group and a hydroxyl group on its aromatic ring.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "vanillin"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-8468",
+    "title": "Vanillic acid · PubChem CID 8468",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/8468",
+    "passage": "Vanillic acid carries a carboxyl group, a methoxy group and a hydroxyl group on its aromatic ring.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "vanillic-acid"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-243",
+    "title": "Benzoic acid · PubChem CID 243",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/243",
+    "passage": "Benzoic acid has a single carboxyl group attached to a benzene ring.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "benzoic-acid"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-338",
+    "title": "Salicylic acid · PubChem CID 338",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/338",
+    "passage": "In salicylic acid, the hydroxyl and carboxyl groups occupy adjacent positions on a benzene ring.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "salicylic-acid"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-311",
+    "title": "Citric acid · PubChem CID 311",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/311",
+    "passage": "Citric acid has three carboxyl groups and one hydroxyl group.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "citric-acid"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-753",
+    "title": "Glycerol · PubChem CID 753",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
+    "passage": "Glycerol has a three-carbon chain bearing three hydroxyl groups.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "glycerol"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "CID-702",
+    "title": "Ethanol · PubChem CID 702",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/702",
+    "passage": "Ethanol has a two-carbon chain bearing one hydroxyl group.",
+    "license": "Original structure note based on the linked PubChem record; contributor terms apply.",
+    "origin": "PubChem",
+    "kind": "structure record",
+    "molecules": [
+      "ethanol"
+    ],
+    "keywords": "identity structure structural difference descriptor functional groups"
+  },
+  {
+    "id": "JCED-2017-7B00065",
+    "title": "Zhong et al. · Temperature-dependent solubility of three methylxanthines (2017)",
+    "url": "https://doi.org/10.1021/acs.jced.7b00065",
+    "data_url": "https://trc.nist.gov/ThermoML/10.1021/acs.jced.7b00065.html",
+    "passage": "Zhong and colleagues measured caffeine, theobromine and theophylline in water by chromatography and found that solubility rose with temperature over 288.15–328.15 K at atmospheric pressure.",
+    "license": "Project-authored summary; original article © American Chemical Society.",
+    "origin": "Journal of Chemical & Engineering Data / NIST ThermoML",
+    "kind": "reported experiment",
+    "molecules": [
+      "caffeine",
+      "theobromine",
+      "theophylline"
+    ],
+    "keywords": "observed experimental measurement aqueous solubility temperature water crystal data"
+  },
+  {
+    "id": "PMID-30381165",
+    "title": "Beri et al. · Solvation in water and aqueous potassium chloride (2018)",
+    "url": "https://europepmc.org/article/MED/30381165",
+    "passage": "Beri and colleagues studied caffeine, theobromine and theophylline in water and aqueous potassium chloride, measuring physical properties that included density and viscosity.",
+    "license": "Project-authored summary; article-specific publisher terms apply.",
+    "origin": "Europe PMC / Food Chemistry",
+    "kind": "reported experiment",
+    "molecules": [
+      "caffeine",
+      "theobromine",
+      "theophylline"
+    ],
+    "keywords": "solvation salt water electrolyte temperature physical properties solvent density viscosity experimental"
+  },
+  {
+    "id": "PMID-15154768",
+    "title": "Delaney · ESOL model of aqueous solubility (2004)",
+    "url": "https://europepmc.org/article/MED/15154768",
+    "passage": "Delaney’s solubility regression used calculated properties including octanol–water logP, molecular weight, the proportion of aromatic heavy atoms and the number of rotatable bonds.",
+    "license": "Project-authored summary; original article © American Chemical Society.",
+    "origin": "Europe PMC / Journal of Chemical Information and Computer Sciences",
+    "kind": "model methodology",
+    "molecules": [],
+    "keywords": "model prediction predicted aqueous solubility logS regression baseline logP descriptors lipophilicity"
+  },
+  {
+    "id": "DOI-C7SC02664A",
+    "title": "Wu et al. · MoleculeNet benchmark (2018)",
+    "url": "https://doi.org/10.1039/C7SC02664A",
+    "passage": "MoleculeNet compared molecular representations and learning algorithms across multiple benchmark tasks, including regression of aqueous solubility on ESOL.",
+    "license": "Project-authored summary; original paper published under CC BY-NC 3.0.",
+    "origin": "Chemical Science",
+    "kind": "model methodology",
+    "molecules": [],
+    "keywords": "graph neural network GNN random forest fingerprint baseline prediction evaluation model benchmark split regression"
+  }
+]

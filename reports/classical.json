@@ -1,0 +1,155 @@
+{
+  "target": "log10(S / (mol/L))",
+  "chemistry_version": "parent-v1",
+  "versions": {
+    "python": "3.12.14",
+    "rdkit": "2025.09.4",
+    "sklearn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3"
+  },
+  "config": {
+    "dataset": "data/delaney-processed.csv",
+    "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+    "seed": 42,
+    "fractions": {
+      "train": 0.7,
+      "validation": 0.1,
+      "calibration": 0.1,
+      "test": 0.1
+    },
+    "similarity_cutoff": 0.85,
+    "domain_quantile": 0.05,
+    "alpha": 0.1,
+    "ridge_alpha": 1.0,
+    "forest": {
+      "n_estimators": 128,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "n_jobs": 2
+    },
+    "reports": "reports",
+    "artifacts": "artifacts"
+  },
+  "split_sha256": "ecaaf3792d8e5cc53d634e8c7f4dc925ea72756f54a6ca889b87966ff8086abe",
+  "preprocessing": {
+    "raw_rows": 1128,
+    "unique_parents": 1117,
+    "excluded_by_reason": {},
+    "duplicate_rows_collapsed": 11,
+    "parents_with_conflicting_targets": 6
+  },
+  "counts": {
+    "train": 782,
+    "validation": 112,
+    "calibration": 112,
+    "test": 111
+  },
+  "components": 255,
+  "max_cross_partition_tanimoto": {
+    "train/validation": 0.7777777777777778,
+    "train/calibration": 0.8421052631578947,
+    "train/test": 0.8235294117647058,
+    "validation/calibration": 0.7777777777777778,
+    "validation/test": 0.8157894736842105,
+    "calibration/test": 0.8421052631578947
+  },
+  "domain_threshold": 0.2857142857142857,
+  "interval_level": 0.9,
+  "models": {
+    "train_mean": {
+      "validation": {
+        "mae": 1.5991121894409939,
+        "rmse": 2.008593647789161,
+        "r2": -0.19147186979928055
+      },
+      "test": {
+        "mae": 2.0608717195456325,
+        "rmse": 2.6277434295599327,
+        "r2": -0.3738264099747197
+      },
+      "calibration_radius": 3.7811086956521742,
+      "interval": {
+        "coverage": 0.8378378378378378,
+        "mean_width": 7.5622173913043484
+      },
+      "test_by_domain": {
+        "inside": {
+          "n": 81,
+          "mae": 2.1880110037573806,
+          "coverage": 0.7777777777777778,
+          "mean_width": 7.5622173913043484
+        },
+        "outside": {
+          "n": 30,
+          "mae": 1.7175956521739129,
+          "coverage": 1.0,
+          "mean_width": 7.5622173913043484
+        }
+      }
+    },
+    "descriptor_ridge": {
+      "validation": {
+        "mae": 0.9631430192581095,
+        "rmse": 1.212152690061033,
+        "r2": 0.5660753890662455
+      },
+      "test": {
+        "mae": 0.9025962548117993,
+        "rmse": 1.253971856516192,
+        "r2": 0.6871461367369058
+      },
+      "calibration_radius": 2.0801121749260014,
+      "interval": {
+        "coverage": 0.9099099099099099,
+        "mean_width": 4.160224349852003
+      },
+      "test_by_domain": {
+        "inside": {
+          "n": 81,
+          "mae": 0.9574548485492431,
+          "coverage": 0.8888888888888888,
+          "mean_width": 4.160224349852003
+        },
+        "outside": {
+          "n": 30,
+          "mae": 0.7544780517207011,
+          "coverage": 0.9666666666666667,
+          "mean_width": 4.160224349852003
+        }
+      }
+    },
+    "fingerprint_rf": {
+      "validation": {
+        "mae": 1.2321720383456547,
+        "rmse": 1.6088094626679508,
+        "r2": 0.23562082315626398
+      },
+      "test": {
+        "mae": 1.5427883996893994,
+        "rmse": 1.9113696145743873,
+        "r2": 0.27313242042548713
+      },
+      "calibration_radius": 3.0646771329365063,
+      "interval": {
+        "coverage": 0.8648648648648649,
+        "mean_width": 6.129354265873013
+      },
+      "test_by_domain": {
+        "inside": {
+          "n": 81,
+          "mae": 1.6009255886036002,
+          "coverage": 0.8148148148148148,
+          "mean_width": 6.129354265873013
+        },
+        "outside": {
+          "n": 30,
+          "mae": 1.385817989621056,
+          "coverage": 1.0,
+          "mean_width": 6.129354265873013
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": "a4112f73e802d6e1e1ab6d168d01fcaf70fe6f0c42302e58a8fe3235f554db6e"
+}

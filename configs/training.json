@@ -1,0 +1,13 @@
+{
+  "dataset": "data/delaney-processed.csv",
+  "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+  "seed": 42,
+  "fractions": {"train": 0.70, "validation": 0.10, "calibration": 0.10, "test": 0.10},
+  "similarity_cutoff": 0.85,
+  "domain_quantile": 0.05,
+  "alpha": 0.10,
+  "ridge_alpha": 1.0,
+  "forest": {"n_estimators": 128, "min_samples_leaf": 2, "max_features": 0.5, "n_jobs": 2},
+  "reports": "reports",
+  "artifacts": "artifacts"
+}

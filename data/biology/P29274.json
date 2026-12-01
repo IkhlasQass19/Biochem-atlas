@@ -1,0 +1,13 @@
+{
+  "accession": "P29274",
+  "name": "Adenosine receptor A2a",
+  "organism": "Homo sapiens",
+  "gene": "ADORA2A",
+  "sequence_length": 412,
+  "uniprot_url": "https://www.uniprot.org/uniprotkb/P29274",
+  "source_url": "https://rest.uniprot.org/uniprotkb/P29274.json",
+  "uniprot_release": "2026_04",
+  "entry_version": 243,
+  "retrieved": "2026-12-01",
+  "source_sha256": "efcbd1a293c9fdff9d85789dfc24fdc9b300751f38e0a81a2e52d1d49cb99b56"
+}
