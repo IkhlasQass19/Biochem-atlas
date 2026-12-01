@@ -6,7 +6,11 @@ BioChem Atlas compares measured molecular properties with model predictions. The
 
 Compare caffeine with theobromine. One ring nitrogen carries a methyl group in caffeine and a hydrogen in theobromine. The change is visible in the structural comparison, adds a hydrogen bond donor in theobromine, and gives the two molecules different graph representations. The explorer puts that calculation beside four solubility estimates, their uncertainty intervals and the paper reporting temperature-dependent measurements for both compounds.
 
-![The comparison explorer showing the two molecular structures and their calculated descriptors](docs/explorer.png)
+## Demo preview
+
+![BioChem Atlas research dashboard showing the compound library, dataset split and held-out model errors](docs/explorer.png)
+
+Research dashboard with the compound library, ESOL split and held-out model comparison. [Desktop and mobile gallery](docs/screenshots.md).
 
 ## Run the explorer
 
